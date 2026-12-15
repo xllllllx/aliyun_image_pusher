@@ -2,3 +2,4 @@
 #--platform=linux/arm64 prometheus-community/ipmi-exporter:1.10.1
 #quay.io/prometheus/busybox-linux-arm64:latest
 --platform=linux/arm64 chamilad/kibana-prometheus-exporte
+mysql
